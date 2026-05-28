@@ -1,0 +1,42 @@
+*.iml
+.gradle
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Credenciales y config sensibles
+google-services.json
+*.key
+service-account.json
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (Cloud Functions)
+functions/node_modules/
+functions/.runtimeconfig.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Testing
+*.log
+*.trace
+test-results/
+reports/

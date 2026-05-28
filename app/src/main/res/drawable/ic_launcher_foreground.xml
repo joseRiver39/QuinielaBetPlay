@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sombra del balón -->
+    <path
+        android:fillColor="#0A4A14"
+        android:pathData="M54,18a36,36 0,1 0,0 72a36,36 0,1 0,0 -72z" />
+
+    <!-- Balón blanco -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20a34,34 0,1 0,0 68a34,34 0,1 0,0 -68z" />
+
+    <!-- Pentágono central verde oscuro -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M54,45 L63,51 L59,61 L49,61 L45,51 Z" />
+
+    <!-- Líneas del balón desde pentágono al borde -->
+    <path
+        android:strokeColor="#CCCCCC"
+        android:strokeWidth="1.8"
+        android:fillColor="#00000000"
+        android:pathData="M54,45 L54,24
+            M63,51 L83,45
+            M59,61 L78,72
+            M49,61 L30,72
+            M45,51 L25,45" />
+
+    <!-- Pentágonos negros laterales (clásico balón de fútbol) -->
+    <path
+        android:fillColor="#2E2E2E"
+        android:pathData="M54,24 L63,27 L65,35 L61,42 L54,45 Z" />
+    <path
+        android:fillColor="#2E2E2E"
+        android:pathData="M83,45 L80,54 L72,57 L65,52 L63,46 Z" />
+    <path
+        android:fillColor="#2E2E2E"
+        android:pathData="M78,72 L69,74 L62,66 L60,58 L67,56 Z" />
+    <path
+        android:fillColor="#2E2E2E"
+        android:pathData="M30,72 L39,74 L46,66 L48,58 L41,56 Z" />
+    <path
+        android:fillColor="#2E2E2E"
+        android:pathData="M25,45 L28,54 L36,57 L43,52 L45,46 Z" />
+
+    <!-- Anillo dorado decorativo alrededor del balón -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M54,18a36,36 0,1 0,0 72a36,36 0,1 0,0 -72z" />
+
+    <!-- Estrella dorada tipo "campeón" arriba a la derecha -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M76,26 L78,32 L84,32 L79,36 L81,42 L76,38 L71,42 L73,36 L68,32 L74,32 Z" />
+</vector>
